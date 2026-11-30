@@ -1,0 +1,6 @@
+Organism,Refseq,Skew minimum (1-based),DoriC start,DoriC end,DoriC center,Distance to DoriC interval (bp),Number of minimum positions,Number of minimum clusters,First minimum,Last minimum,Minima spread (bp),Largest cluster size
+Escherichia coli W3110 DNA,AC_000091.1,3711081,3710670,3711047,3710858.5,34,4,1,3711080,3711083,3,4
+Chlamydia trachomatis D/UW-3/CX,NC_000117.1,720386,719974,720270,720122.0,116,6,1,720385,720390,5,6
+Thermotoga maritima MSB8,NC_000853.1,156979,156961,157517,157239.0,0,13,1,156978,157003,25,13
+Mycoplasma genitalium G37,NC_000908.2,781,578582,579223,578902.5,577801,14,1,780,793,13,14
+Escherichia coli K12,NC_000913.2,3923621,3923657,3924034,3923845.5,36,4,1,3923620,3923623,3,4
